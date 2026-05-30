@@ -1,21 +1,24 @@
 {
 "log": {
-"loglevel": "warning"
+"loglevel": "debug"
 },
 "inbounds": [
 {
+"listen": "0.0.0.0",
 "port": 8080,
 "protocol": "vless",
 "settings": {
 "clients": [
 {
-"id": "146e165d-b41a-406b-952a-3fed4fb93c26"
+"id": "146e165d-b41a-406b-952a-3fed4fb93c26",
+"level": 0
 }
 ],
 "decryption": "none"
 },
 "streamSettings": {
 "network": "ws",
+"security": "none",
 "wsSettings": {
 "path": "/ws"
 }
